@@ -1,4 +1,4 @@
-# 🛡️ Home Security Lab
+# Home Security Lab
 
 Finding weaknesses in a deliberately vulnerable machine, and working out how to fix them.
 
